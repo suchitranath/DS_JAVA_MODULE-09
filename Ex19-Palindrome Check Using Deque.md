@@ -1,5 +1,5 @@
 # Ex19 Palindrome Check Using Deque
-## DATE:14-11-2025
+
 ## AIM:
 To design a program that checks whether a given message is a palindrome by removing all non-alphanumeric characters, converting all characters to lowercase, and using a deque data structure for comparison.
 
@@ -17,8 +17,8 @@ To design a program that checks whether a given message is a palindrome by remov
 ```
 /*
 Program to check whether a given message is a palindrome by removing all non-alphanumeric characters.
-Developed by: SINGAMALA VENKATA SAI KUMAR REDDY
-RegisterNumber: 212223230208
+Developed by: SUCHITRA NATH
+RegisterNumber: 212223220112
 */
 import java.util.*;
 
