@@ -1,5 +1,5 @@
 # Ex17 Reversing a String Using Stack Data Structure
-## DATE:14-11-2025
+
 ## AIM:
 To write a Java program that reverses an input string using a stack, without using built-in reverse functions.
 
@@ -15,8 +15,8 @@ To write a Java program that reverses an input string using a stack, without usi
 ```
  /*
 Program to reverse an input string using a stack
-Developed by: SINGAMALA VENKATA SAI KUMAR REDDY
-RegisterNumber: 212223230208
+Developed by:SUCHITRA NATH
+RegisterNumber: 212223220112
 */
 import java.util.*;
 
