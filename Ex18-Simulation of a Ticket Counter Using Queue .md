@@ -1,5 +1,5 @@
 # Ex18 Simulation of a Ticket Counter Using Queue (Linked List Implementation)
-## DATE:14-11-2025
+
 ## AIM:
 To simulate the functioning of a ticket counter that operates on a First-In-First-Out (FIFO) basis using a queue implemented via a linked list in Java.
 ## Algorithm
@@ -16,8 +16,8 @@ To simulate the functioning of a ticket counter that operates on a First-In-Firs
 ```
 /*
 Program to simulate the functioning of a ticket counter that operates on a First-In-First-Out (FIFO)
-Developed by: SINGAMALA VENKATA SAI KUMAR REDDY
-RegisterNumber: 212223230208
+Developed by: SUCHITRA NATH
+RegisterNumber: 212223220112
 */
 class Node {
     String data;
