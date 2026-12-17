@@ -1,5 +1,5 @@
 # Ex20 Sorting an Array using Merge Sort Algorithm
-## DATE:14-11-2025
+
 ## AIM:
 To design a program that sorts a given array of integers in ascending order without using built-in sorting functions, achieving O(n log n) time complexity and minimal space usage.
 ## Algorithm
@@ -14,8 +14,8 @@ To design a program that sorts a given array of integers in ascending order with
 ```
 /*
 Program to sort a given array of integers in ascending order without using built-in sorting functions
-Developed by: SINGAMALA VENKATA SAI KUMAR REDDY
-RegisterNumber: 212223230208
+Developed by: SUCHITRA NATH
+RegisterNumber:212223220112
 */
 import java.util.*;
 
